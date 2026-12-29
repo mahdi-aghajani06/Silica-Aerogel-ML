@@ -29,6 +29,10 @@ The project dataset was compiled from the following sources:
 
 - Dataset provided by Fanous Research and Innovation Center
 
+**Download the Pre-trained Model:**
+
+[Download aerogel_models.joblib (v1.0.0)](https://github.com/mahdi-aghajani06/Silica-Aerogel-ML/releases/tag/v1.0.0)
+
 ## 1. Project Overview
 
 This project develops a machine-learning-based prediction and design system for aerogel-based insulating materials. The system uses material and structural parameters to predict selected mechanical properties. It also includes a design-search module that identifies promising combinations of grain size and aerogel weight percentage based on predicted material performance.
@@ -237,9 +241,6 @@ Open a terminal in the project folder and run:
 ```bash
 python Aerogel_ML.py
 ```
-**Download the Pre-trained Model:**
-
-[Download aerogel_models.joblib (v1.0.0)](https://github.com/mahdi-aghajani06/Silica-Aerogel-ML/releases/tag/v1.0.0)
 
 This program prepares the data, performs physical and statistical cleaning, trains and compares the regression models, evaluates the selected models, performs the design search, and saves the results.
 
