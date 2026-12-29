@@ -237,6 +237,9 @@ Open a terminal in the project folder and run:
 ```bash
 python Aerogel_ML.py
 ```
+**Download the Pre-trained Model:**
+
+[Download aerogel_models.joblib (v1.0.0)](https://github.com/mahdi-aghajani06/Silica-Aerogel-ML/releases/tag/v1.0.0)
 
 This program prepares the data, performs physical and statistical cleaning, trains and compares the regression models, evaluates the selected models, performs the design search, and saves the results.
 
