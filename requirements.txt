@@ -1,0 +1,40 @@
+Project name: Optimization of Silica Aerogel Composites and Their Replacement of Conventional Industrial Insulation Materials
+Python Version: 3.13
+
+Required Python Libraries
+-------------------------
+
+1. NumPy
+   Version: 2.5.5
+
+2. Pandas
+   Version: 3.1.2
+
+
+3. Scikit-learn
+   Version: 1.10.0
+   Purpose: Machine-learning models (Random Forest and Extra Trees), data imputation,
+   train/test splitting, and model evaluation.
+
+4. Joblib
+   Version: 1.6.0
+
+
+Standard Python Modules
+-----------------------
+- os: File and directory path handling.
+
+These modules are included with Python and do not need to be installed separately.
+
+
+Installation Command
+--------------------
+
+pip install numpy==2.5.5 pandas==3.1.2 scikit-learn==1.10.0 joblib==1.6.0
+
+
+Note
+----
+Use matching package versions when training the models in Aerogel_ML.py and loading
+them in Aerogel_UI.py. Different scikit-learn versions may cause compatibility
+issues with saved model files.
