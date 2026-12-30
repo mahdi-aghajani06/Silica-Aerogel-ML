@@ -330,4 +330,4 @@ The final software is divided into a model-training program and an interactive u
 
 ## Acknowledgment
 
-We would like to express our sincere gratitude to our course instructor for their guidance, constructive feedback, and support throughout the development of this project.
+We would like to express our sincere gratitude to our course instructor, Dr. Darab for their guidance, constructive feedback, and support throughout the development of this project.
