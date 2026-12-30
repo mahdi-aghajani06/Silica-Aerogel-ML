@@ -327,3 +327,7 @@ The selected design and its predicted properties are printed by the program when
 This project presents a machine-learning workflow for predicting mechanical properties and exploring candidate designs for aerogel-based materials. The workflow combines data preparation, statistical and physical consistency checks, KNN imputation, Random Forest and Extra Trees regression, model evaluation, conformal calibration, and Pareto-based design search.
 
 The final software is divided into a model-training program and an interactive user interface. This structure allows the models to be trained and saved once, then reused for direct property prediction and target-based design exploration.
+
+## Acknowledgment
+
+We would like to express our sincere gratitude to our course instructor for their guidance, constructive feedback, and support throughout the development of this project.
