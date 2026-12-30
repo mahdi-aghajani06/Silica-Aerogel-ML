@@ -23,7 +23,8 @@ The project dataset was compiled from the following sources:
 
 ### Research Article
 
-- *Silica Aerogels Having High Flexibility and Hydrophobicity Prepared by Sol-Gel Method* (subscription/paywalled article)
+- *open access articles about Aerogel, Aerogel composites, & industrial insulators.*
+- *Silica Aerogels Having High Flexibility and Hydrophobicity Prepared by Sol-Gel Method* (paywalled article)
 
 ### Experimental Laboratory Data
 
